@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .zwanzig = .{
-            .url = "https://github.com/forketyfork/zwanzig/archive/refs/tags/v0.22.0.tar.gz",
-            .hash = "zwanzig-0.22.0-oiXZlsxEJACIezSow4YLCoEcHbOxysTAylx3PC4kkx0G",
+            .url = "https://github.com/forketyfork/zwanzig/archive/refs/tags/v0.23.0.tar.gz",
+            .hash = "zwanzig-0.23.0-oiXZlniIKgCTtiuNRR6hube1cDTGp285sG7K6JbVfeKp",
         },
     },
     .paths = .{
